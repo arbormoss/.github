@@ -10,4 +10,5 @@ One of the best books I've read about software development is [The Programmer's 
 My [Codeberg](https://codeberg.org/arbor) has more of my personal projects,
 and projects for student organizations I'm part of.
 
-The best way to reach me is by email: arborgarnett `{at}` gmail `{dot}` com
+The best way to reach me is by email: `arborgarnett {at} gmail {dot} com`
+
